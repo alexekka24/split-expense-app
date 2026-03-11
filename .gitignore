@@ -1,0 +1,14 @@
+# Node
+node_modules
+dist
+
+# Angular
+.angular
+coverage
+
+# .NET
+bin
+obj
+
+# OS
+.DS_Store
